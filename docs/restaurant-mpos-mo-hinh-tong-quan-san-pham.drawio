@@ -1,0 +1,76 @@
+<mxfile host="65bd71144e">
+    <diagram name="Mô hình tổng quan sản phẩm" id="0">
+        <mxGraphModel dx="1296" dy="775" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1520" pageHeight="640" math="0" shadow="0" adaptiveColors="auto">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="title" parent="1" style="text;html=1;fontSize=20;fontStyle=1;align=left;" value="Restaurant mPOS – Mô hình tổng quan sản phẩm (AS-IS)" vertex="1">
+                    <mxGeometry height="36" width="900" x="40" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="sum" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;align=left;verticalAlign=top;spacing=10;fontSize=13;" value="&lt;b&gt;Restaurant mPOS&lt;/b&gt;&lt;br&gt;&lt;br&gt;1. Actor: Nhân viên phục vụ / thu ngân, Quản lý nhà hàng – dùng Web app (trình duyệt PC/tablet)&lt;br&gt;&lt;br&gt;2. Mục đích chính: vận hành 1 nhà hàng tại chỗ – sơ đồ bàn, đặt bàn, gọi món, chuyển bàn, thanh toán; quản trị menu, cấu hình bàn, khách hàng, báo cáo&lt;br&gt;&lt;br&gt;3. Các bên liên quan: Netlify (hosting), Unsplash (ảnh món mẫu). Chưa có backend, DB, cổng thanh toán&lt;br&gt;&lt;br&gt;4. Cách kiếm tiền: CHƯA thể hiện trong repo – giả định SaaS thuê bao theo nhà hàng&lt;br&gt;&lt;br&gt;5. Giai đoạn: MVP/prototype, dữ liệu lưu localStorage" vertex="1">
+                    <mxGeometry height="470" width="280" x="40" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="a1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fontSize=14;" value="Phục vụ /&lt;br&gt;Thu ngân" vertex="1">
+                    <mxGeometry height="60" width="30" x="445" y="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="a2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fontSize=14;" value="Quản lý&lt;br&gt;nhà hàng" vertex="1">
+                    <mxGeometry height="60" width="30" x="445" y="380" as="geometry"/>
+                </mxCell>
+                <mxCell id="w1" parent="1" style="shape=mxgraph.mockup.containers.browserWindow;verticalLabelPosition=bottom;verticalAlign=top;html=1;fontSize=14;strokeColor=#666666;fillColor=#ffffff;" value="Web app" vertex="1">
+                    <mxGeometry height="56" width="70" x="570" y="142" as="geometry"/>
+                </mxCell>
+                <mxCell id="w2" parent="1" style="shape=mxgraph.mockup.containers.browserWindow;verticalLabelPosition=bottom;verticalAlign=top;html=1;fontSize=14;strokeColor=#666666;fillColor=#ffffff;" value="Web app" vertex="1">
+                    <mxGeometry height="56" width="70" x="570" y="382" as="geometry"/>
+                </mxCell>
+                <mxCell id="m1" parent="1" style="swimlane;startSize=28;fillColor=#e1d5e7;strokeColor=#9673a6;html=1;fontSize=14;fontStyle=1;" value="Vận hành tại quán" vertex="1">
+                    <mxGeometry height="200" width="270" x="730" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="m1t" parent="m1" style="text;html=1;align=left;verticalAlign=top;fontSize=13;whiteSpace=wrap;" value="• Sơ đồ bàn theo tầng + bộ lọc&lt;br&gt;• Đặt bàn&lt;br&gt;• Đổi trạng thái bàn (6 trạng thái)&lt;br&gt;• Gọi món / cập nhật order&lt;br&gt;• Chuyển bàn + lịch sử chuyển&lt;br&gt;• Thanh toán (Tiền mặt/Thẻ/QR, VAT 10%)" vertex="1">
+                    <mxGeometry height="160" width="250" x="10" y="34" as="geometry"/>
+                </mxCell>
+                <mxCell id="m2" parent="1" style="swimlane;startSize=28;fillColor=#e1d5e7;strokeColor=#9673a6;html=1;fontSize=14;fontStyle=1;" value="Quản trị" vertex="1">
+                    <mxGeometry height="170" width="270" x="730" y="325" as="geometry"/>
+                </mxCell>
+                <mxCell id="m2t" parent="m2" style="text;html=1;align=left;verticalAlign=top;fontSize=13;whiteSpace=wrap;" value="• Cấu hình bàn / tầng / loại bàn&lt;br&gt;• Quản lý menu (CRUD, ảnh, trạng thái)&lt;br&gt;• Lịch sử &amp;amp; thống kê khách hàng&lt;br&gt;• Báo cáo tổng hợp (8 tab, biểu đồ)" vertex="1">
+                    <mxGeometry height="130" width="250" x="10" y="34" as="geometry"/>
+                </mxCell>
+                <mxCell id="note" parent="1" style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFF9B2;strokeColor=#d6b656;fontSize=12;align=left;spacing=6;" value="Chưa có backend / đăng nhập / phân quyền: 2 actor dùng chung 1 web app, menu bên trái hiển thị đủ cho mọi người. Dữ liệu chỉ nằm trên từng trình duyệt." vertex="1">
+                    <mxGeometry height="70" width="270" x="730" y="515" as="geometry"/>
+                </mxCell>
+                <mxCell id="db" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;" value="localStorage&lt;br&gt;&lt;small&gt;(trình duyệt)&lt;/small&gt;&lt;br&gt;&lt;br&gt;&lt;small&gt;bàn, menu, khách,&lt;br&gt;thanh toán, chuyển bàn&lt;/small&gt;" vertex="1">
+                    <mxGeometry height="400" width="150" x="1100" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="nf" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=14;" value="Netlify&lt;br&gt;&lt;small&gt;Hosting web tĩnh&lt;/small&gt;" vertex="1">
+                    <mxGeometry height="60" width="140" x="1350" y="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="us" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;fontSize=14;" value="Unsplash&lt;br&gt;&lt;small&gt;Ảnh món mẫu&lt;/small&gt;" vertex="1">
+                    <mxGeometry height="60" width="140" x="1350" y="380" as="geometry"/>
+                </mxCell>
+                <mxCell id="e1" edge="1" parent="1" source="a1" target="w1" style="shape=flexArrow;endArrow=classic;startArrow=classic;width=6;endWidth=14;startWidth=14;endSize=4;startSize=4;html=1;fillColor=#f5f5f5;strokeColor=#666666;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e2" edge="1" parent="1" source="a2" target="w2" style="shape=flexArrow;endArrow=classic;startArrow=classic;width=6;endWidth=14;startWidth=14;endSize=4;startSize=4;html=1;fillColor=#f5f5f5;strokeColor=#666666;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e3" edge="1" parent="1" source="w1" target="m1" style="shape=flexArrow;endArrow=classic;startArrow=classic;width=6;endWidth=14;startWidth=14;endSize=4;startSize=4;html=1;fillColor=#f5f5f5;strokeColor=#666666;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e4" edge="1" parent="1" source="w2" target="m2" style="shape=flexArrow;endArrow=classic;startArrow=classic;width=6;endWidth=14;startWidth=14;endSize=4;startSize=4;html=1;fillColor=#f5f5f5;strokeColor=#666666;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e5" edge="1" parent="1" source="m1" target="db" value="đọc/ghi" style="shape=flexArrow;endArrow=classic;startArrow=classic;width=6;endWidth=14;startWidth=14;endSize=4;startSize=4;html=1;fillColor=#f5f5f5;strokeColor=#666666;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.2;entryDx=0;entryDy=0;">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e6" edge="1" parent="1" source="m2" target="db" value="đọc/ghi" style="shape=flexArrow;endArrow=classic;startArrow=classic;width=6;endWidth=14;startWidth=14;endSize=4;startSize=4;html=1;fillColor=#f5f5f5;strokeColor=#666666;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.8;entryDx=0;entryDy=0;">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e7" edge="1" parent="1" source="db" target="nf" value="deploy" style="shape=flexArrow;endArrow=classic;startArrow=classic;width=6;endWidth=14;startWidth=14;endSize=4;startSize=4;html=1;fillColor=#f5f5f5;strokeColor=#666666;dashed=1;labelBackgroundColor=#ffffff;exitX=1;exitY=0.2;exitDx=0;exitDy=0;entryX=0;entryY=0.5;">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e8" edge="1" parent="1" source="db" target="us" value="URL ảnh" style="shape=flexArrow;endArrow=classic;startArrow=classic;width=6;endWidth=14;startWidth=14;endSize=4;startSize=4;html=1;fillColor=#f5f5f5;strokeColor=#666666;dashed=1;labelBackgroundColor=#ffffff;exitX=1;exitY=0.8;exitDx=0;exitDy=0;entryX=0;entryY=0.5;">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
